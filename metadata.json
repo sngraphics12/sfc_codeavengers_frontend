@@ -1,0 +1,5 @@
+{
+  "name": "EventSphere",
+  "description": "A comprehensive event management portal for colleges, allowing students to discover, register for, and engage with campus events. Features role-based access for participants, organizers, and administrators to streamline event creation, management, and attendance.",
+  "requestFramePermissions": []
+}
